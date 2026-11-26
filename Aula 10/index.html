@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 10 — Manipulação do DOM</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <h1>Exercícios — Aula 10 (DOM)</h1>
+
+  <!-- Exercício 1: Cartão de perfil -->
+  <section class="bloco">
+    <h2>1. Cartão de Perfil</h2>
+    <div id="cartao-perfil" class="cartao">
+      <h2 id="perfil-nome">Nome Antigo</h2>
+      <p id="perfil-bio">Bio provisória...</p>
+      <div id="perfil-cor" class="faixa-cor"></div>
+    </div>
+  </section>
+
+  <!-- Exercício 2: Semáforo de classes -->
+  <section class="bloco">
+    <h2>2. Semáforo de Classes</h2>
+    <p id="msg-ok">Sistema operando normalmente.</p>
+    <p id="msg-atencao">Atenção: verifique os dados antes de enviar.</p>
+    <p id="msg-erro">Erro crítico ao processar a solicitação.</p>
+  </section>
+
+  <!-- Exercício 3: Lista gerada -->
+  <section class="bloco">
+    <h2>3. Lista Gerada</h2>
+    <ul id="lista-linguagens"></ul>
+  </section>
+
+  <!-- Exercício 4 e Desafio 🌶️ 5: Tabela de alunos + Filtro renderizado -->
+  <section class="bloco">
+    <h2>4 & 5. Lista de Alunos (Todos vs. Aprovados)</h2>
+
+    <h3>Todos os Alunos</h3>
+    <ul id="lista-todos"></ul>
+
+    <h3>Apenas Aprovados (Desafio 🌶️)</h3>
+    <ul id="lista-aprovados"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

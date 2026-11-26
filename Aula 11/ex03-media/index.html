@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Ex 03 — Calculadora de Média</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 400px; margin: 50px auto; }
+    input { display: block; width: 100%; padding: 8px; margin-bottom: 10px; box-sizing: border-box; }
+    button { padding: 10px 15px; cursor: pointer; }
+    .aprovado { color: #16a34a; font-weight: bold; }
+    .reprovado { color: #dc2626; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Calculadora de Média</h1>
+  <input type="number" id="nota1" placeholder="Nota 1" step="0.1">
+  <input type="number" id="nota2" placeholder="Nota 2" step="0.1">
+  <input type="number" id="nota3" placeholder="Nota 3" step="0.1">
+  <button id="btn-calcular">Calcular Média</button>
+  <p id="resultado"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

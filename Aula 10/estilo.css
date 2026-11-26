@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.bloco {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Exercício 1: Cartão de perfil */
+.cartao {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.faixa-cor {
+  height: 35px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* Exercício 2: Semáforo de classes */
+.ok {
+  color: #15803d;
+  background-color: #dcfce7;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.atencao {
+  color: #a16207;
+  background-color: #fef9c3;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.erro {
+  color: #b91c1c;
+  background-color: #fee2e2;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Exercícios 4 e 5: Situação dos alunos */
+li {
+  margin-bottom: 6px;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.aprovado {
+  color: #166534;
+  background-color: #bbf7d0;
+  font-weight: bold;
+}
+
+.reprovado {
+  color: #991b1b;
+  background-color: #fecaca;
+}
