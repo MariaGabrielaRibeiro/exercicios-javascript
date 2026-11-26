@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Filmes</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="topo">
+    <h1>🎬 Catálogo de Filmes</h1>
+    <p class="subtitulo">Os filmes da turma, com gênero e nota</p>
+    <p class="quero-ver">🎟️ Quero ver: <span id="contador-quero-ver">0</span></p>
+  </header>
+
+  <main>
+    <section class="barra">
+      <label for="filtro-genero">Gênero</label>
+      <select id="filtro-genero">
+        <option value="Todos">Todos</option>
+        <option value="Ação">Ação</option>
+        <option value="Comédia">Comédia</option>
+        <option value="Drama">Drama</option>
+        <option value="Ficção">Ficção</option>
+        <option value="Animação">Animação</option>
+      </select>
+      <p id="estatisticas"></p>
+    </section>
+
+    <section class="filmes">
+      <h2>Filmes</h2>
+      <div id="lista-filmes" class="lista"></div>
+    </section>
+  </main>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

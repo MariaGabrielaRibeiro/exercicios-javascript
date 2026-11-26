@@ -1,0 +1,56 @@
+:root {
+  --cor-principal: #4f46e5;
+  --cor-fundo: #f3f4f6;
+  --cor-texto: #1f2937;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header, footer {
+  text-align: center;
+  padding: 15px 0;
+}
+
+header h1 {
+  color: var(--cor-principal);
+}
+
+/* Caixa com padding, borda e border-radius */
+.caixa {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Hobbies lado a lado com Flexbox */
+.lista-hobbies {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.lista-hobbies li {
+  background-color: var(--cor-fundo);
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 1px solid var(--cor-principal);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+/* Efeito de :hover */
+.lista-hobbies li:hover {
+  background-color: var(--cor-principal);
+  color: #ffffff;
+  transform: translateY(-3px);
+}
